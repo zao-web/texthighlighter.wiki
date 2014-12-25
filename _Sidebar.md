@@ -4,3 +4,7 @@
   * [[What about old jQuery TextHighlighter?|Home#what-about-old-jquery-texthighlighter]]
   * [[More documentation?|Home#more-documentation]]
 * [[Guide]]
+  * [[TextHighlighter constructor|Guide#texthighlighter-constructor]]
+      * [[Callbacks|Guide#callbacks]]
+  * [[Highlighting|Guide#highlighting]]
+      * [[Normalization|Guide#normalization]]
