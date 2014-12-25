@@ -22,6 +22,7 @@ And the last, but not least - a few new features has been added:
  * You can now find and highlight all occurrences of given search phrase. This is done with use of `window.find` in browsers which support it, and `TextRange` object in IE.
  * Obtaining existing highlights should be more meaningful now since highlights are logically grouped.
 
+<a name="more-doc"/>
 ## More documentation?
 
 You can take a look at [API reference](http://mir3z.github.io/texthighlighter/doc/) or [[Guide section|Guide]] on this wiki.
