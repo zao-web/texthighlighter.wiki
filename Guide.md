@@ -63,4 +63,15 @@ To remove highlights use `removeHighlights([element])` method. If element is giv
 This method triggers `onRemoveHighlight` callback.
 
 ## Serialization
-_TBD..._
+
+Serialization allows you to store all highlights in textual form:
+
+```javascript
+var serialized = hltr.serializeHighlights();
+```
+
+Serialized highlights can be deserialized later:
+
+```javascript
+hltr.deserializeHighlights(serialized);
+```
