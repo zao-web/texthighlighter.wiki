@@ -8,3 +8,6 @@
       * [[Callbacks|Guide#callbacks]]
   * [[Highlighting|Guide#highlighting]]
       * [[Normalization|Guide#normalization]]
+  * [[Obtaining highlights|Guide#obtaining-highlights]]
+  * [[Removing highlights|Guide#removing-highlights]]
+  * [[Serialization|Guide#serialization]]
