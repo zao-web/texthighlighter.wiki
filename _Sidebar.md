@@ -1,2 +1,6 @@
 * [[Home]]
+  * [[Overview|Home#overview]]
+  * [[How it works?|Home#how-it-works]]
+  * [[What about old jQuery TextHighlighter?|Home#what-about-old-jquery-texthighlighter]]
+  * [[More documentation?|Home#more-documentation]]
 * [[Guide]]
