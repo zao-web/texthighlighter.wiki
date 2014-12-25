@@ -1,1 +1,24 @@
 # Guide
+
+## TextHighlighter constructor
+
+Consider following code:
+
+```javascript
+var hltr = new TextHighlighter(el, options);
+```
+
+* `el` (mandatory) - is a HTML element to which highlighter is applied to. This means that highlighting is working only within this element.
+* `options` (optional) - is an object with additional options, especially highlighter callback functions. For the full list of options see [API reference](http://mir3z.github.io/texthighlighter/doc/TextHighlighter.html#TextHighlighter).
+
+### Callbacks
+
+There are three callback function which can be specified in constructor options:
+
+* `onBeforeHighlight` - this function is called _before_ any highlight is created. It receives [range](http://www.w3.org/TR/DOM-Level-2-Traversal-Range/ranges.html) object as its only argument. This function should return boolean value. Return `true` to continue highlighting or `false` to prevent highlighting.
+* `onAfterHighlight` - this function is called _after_ highlighting is done. It receives three arguments: range, created highlights and a timestamp. Range is the same range object as in `onBeforeHighlight`. Second arguments is an array of created and normalized highlights (span tags). The last arguments is the timestamp. Please note that during single highlighting process it may be necessary to create multiple span elements. All these span elements get the same timestamp, so timestamps allow to group span elements in one logical highlight.
+* `onRemoveHighlight` - this function is called before highlight is removed. Removing highlight is passed as arguments. This function should return `true` to finally remove the highlight or `false` to prevent removal.
+
+## Highlighting
+## Obtaining highlights
+## Removing highlights
