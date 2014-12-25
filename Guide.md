@@ -11,6 +11,13 @@ var hltr = new TextHighlighter(el, options);
 * `el` (mandatory) - is a HTML element to which highlighter is applied to. This means that highlighting is working only within this element.
 * `options` (optional) - is an object with additional options, especially highlighter callback functions. For the full list of options see [API reference](http://mir3z.github.io/texthighlighter/doc/TextHighlighter.html#TextHighlighter).
 
+If you love jQuery you may also use built-in jQuery wrapper:
+
+```javascript
+$('#sandbox').textHighlighter(/* options */);
+var hltr = $('#sandbox').getHighlighter()
+```
+
 ### Callbacks
 
 There are three callback function which can be specified in constructor options:
@@ -25,12 +32,35 @@ Highlighting is done by wrapping selected text in `span` tags. Just select any t
 
 You may also use `find` method, which finds and highlights all occurrences of given text.
 
+Highlighting triggers `onBeforeHighlight` and `onAfterHighlight` callbacks.
+
 ### Normalization
 
 Highlighting process may require to wrap text in multiple `span` elements. These spans are normalized which ensures that highlighting is done with minimal possible number of span tags. Also highlights should not be nested if possible. This keeps DOM as clean as possible without redundant elements.
 
 ## Obtaining highlights
-_TBD..._
+
+Existing highlights can be obtained by `getHighlights(params)` method. In its simplest form it returns array of highlighted `span` tags in whole element the higlighter was applied to. It can be tweaked, however, by `params` object:
+
+* `container` - returns highlights from this element. Default: the element the highlighter is applied to.
+* `andSelf` - if set to `true` and container is a highlight itself, add container to returned results. Default: true.
+* `grouped` - if set to `true` highlights are grouped by `timestamp` attribute and the method returns array of object. Each object represents a logical highlight and has the following form:
+
+```javascript
+{
+    chunks: Array[3]
+    timestamp: "1419513807235"
+    toString: function () { ... }
+}
+```
+
+Where `chunks` is the array of `span` elements which belongs to the highlight, `timestamp` is the actual timestamp of the highlight and `toString` is method which returns text content gathered from each chunk.
 
 ## Removing highlights
+
+To remove highlights use `removeHighlights([element])` method. If element is given, it removes highlights from that element. If element is highlight itself it is removed as well. If element is omitted, it removes highlights from whole element the highlighter was applied to. 
+
+This method triggers `onRemoveHighlight` callback.
+
+## Serialization
 _TBD..._
