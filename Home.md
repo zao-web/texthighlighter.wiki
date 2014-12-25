@@ -1,5 +1,3 @@
-# TextHighlighter Wiki
-
 ## Overview
 
 TextHighlighter allows you to highlight text on web pages. It can be done by selecting text manually or by automatically searching all occurrences of given phrase.
