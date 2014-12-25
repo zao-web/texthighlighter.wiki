@@ -20,5 +20,17 @@ There are three callback function which can be specified in constructor options:
 * `onRemoveHighlight` - this function is called before highlight is removed. Removing highlight is passed as arguments. This function should return `true` to finally remove the highlight or `false` to prevent removal.
 
 ## Highlighting
+
+Highlighting is done by wrapping selected text in `span` tags. Just select any text and a colorful highlight should appear.
+
+You may also use `find` method, which finds and highlights all occurrences of given text.
+
+### Normalization
+
+Highlighting process may require to wrap text in multiple `span` elements. These spans are normalized which ensures that highlighting is done with minimal possible number of span tags. Also highlights should not be nested if possible. This keeps DOM as clean as possible without redundant elements.
+
 ## Obtaining highlights
+_TBD..._
+
 ## Removing highlights
+_TBD..._
