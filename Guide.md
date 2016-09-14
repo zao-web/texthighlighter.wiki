@@ -9,7 +9,7 @@ var hltr = new TextHighlighter(el, options);
 ```
 
 * `el` (mandatory) - is a HTML element to which highlighter is applied to. This means that highlighting is working only within this element.
-* `options` (optional) - is an object with additional options, especially highlighter callback functions. For the full list of options see [API reference](http://mir3z.github.io/texthighlighter/doc/TextHighlighter.html#TextHighlighter).
+* `options` (optional) - is an object with additional options, especially highlighter callback functions. For the full list of options see [API reference](http://zao-web.github.io/texthighlighter/doc/TextHighlighter.html#TextHighlighter).
 
 If you love jQuery you may also use built-in jQuery wrapper:
 

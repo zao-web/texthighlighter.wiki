@@ -22,4 +22,4 @@ And the last, but not least - a few new features has been added:
 
 ## More documentation?
 
-You can take a look at [API reference](http://mir3z.github.io/texthighlighter/doc/) or [[Guide section|Guide]] on this wiki.
+You can take a look at [API reference](http://zao-web.github.io/texthighlighter/doc/) or [[Guide section|Guide]] on this wiki.
